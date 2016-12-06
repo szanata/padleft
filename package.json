@@ -1,0 +1,27 @@
+{
+  "name": "padLeft",
+  "version": "0.0.1",
+  "description": "JS padLeft fn implementation",
+  "main": "padleft.js",
+  "dependencies": {},
+  "engines": {
+    "node": "6.3.1",
+    "npm": "3.10.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:madeinstefano/padLeft.git"
+  },
+  "keywords": [
+    "padleft",
+    "string",
+    "js"
+  ],
+  "scripts": {
+    "test": "make test"
+  },
+  "devDependencies": {
+    "chai": "^3.5.0",
+    "mocha": "^3.0.2"
+  }
+}
